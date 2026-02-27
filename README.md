@@ -15,8 +15,6 @@ The application allows users to:
 
 Each user can only access and manage their own notes.
 
----
-
 ## Technologies Used
 
 Back-End:
@@ -31,27 +29,6 @@ Front-End:
 - HTML
 - CSS
 - Vanilla JavaScript (Fetch API)
-
----
-
-## Project Structure
-
-note-taking-app/
-│
-├── controllers/
-├── middleware/
-├── models/
-├── routes/
-├── public/
-│   ├── index.html
-│   ├── app.js
-│   └── styles.css
-│
-├── server.js
-├── package.json
-├── .env
-
----
 
 ## Setup Instructions
 
@@ -86,8 +63,6 @@ npm start
 
 http://localhost:3000
 
----
-
 ## API Endpoints
 
 Authentication
@@ -104,8 +79,6 @@ Logs out the current user.
 GET /api/auth/me  
 Returns the currently logged-in user.
 
----
-
 Notes (Protected Routes)
 
 GET /api/notes  
@@ -120,8 +93,6 @@ Updates an existing note.
 DELETE /api/notes/:id  
 Deletes a note.
 
----
-
 ## Validation and Error Handling
 
 - Email must be valid.
@@ -131,8 +102,6 @@ Deletes a note.
 - Protected routes return 401 if not authenticated.
 - Invalid requests return clear error messages.
 
----
-
 ## Challenges Faced
 
 One of the biggest challenges was debugging route handler errors when functions were not exported correctly. Express requires route handlers to be actual functions, and if a file exports the wrong thing or nothing at all, the server crashes.
@@ -140,8 +109,6 @@ One of the biggest challenges was debugging route handler errors when functions 
 Another challenge was configuring session storage using connect-mongo and understanding how environment variables work with dotenv.
 
 Testing API endpoints manually in the browser console helped me understand how the front-end and back-end communicate using REST APIs.
-
----
 
 ## What I Learned
 
@@ -151,8 +118,6 @@ Testing API endpoints manually in the browser console helped me understand how t
 - How to implement authentication with sessions
 - How to protect routes
 - How to integrate front-end fetch requests with back-end routes
-
----
 
 ## Future Improvements
 
